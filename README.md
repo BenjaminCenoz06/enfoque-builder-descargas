@@ -6,8 +6,6 @@ Programa para crear webs. Funciona en tu computadora, sin cuenta.
 - **Mac** (Intel o Apple Silicon, macOS 11 o más nuevo): [Enfoque-Builder-Mac.dmg](https://github.com/BenjaminCenoz06/enfoque-builder-descargas/releases/latest/download/Enfoque-Builder-Mac.dmg)
 - **Windows** (64 bits, Windows 10 o más nuevo): [Enfoque-Builder-Windows.exe](https://github.com/BenjaminCenoz06/enfoque-builder-descargas/releases/latest/download/Enfoque-Builder-Windows.exe)
 
-Tenés que haber iniciado sesión en GitHub con la cuenta invitada.
-
 ## Instalar en Mac
 1. Abrí el `.dmg` y arrastrá Enfoque Builder a Aplicaciones.
 2. Abrilo. La primera vez el sistema lo frena, porque no tiene firma paga de Apple.
